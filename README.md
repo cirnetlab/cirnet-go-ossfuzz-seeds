@@ -1,0 +1,1 @@
+# cirnet-go-ossfuzz-seeds
